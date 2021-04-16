@@ -1,6 +1,6 @@
 # Material needed:
 - [Paint.net](https://www.getpaint.net/)
-- Game screenshot above at or above 600x600 pixels
+- Game screenshot at or above 600x600 pixels
 - White system png logo with at least the width of 450 pixels 
 - Patience
 
