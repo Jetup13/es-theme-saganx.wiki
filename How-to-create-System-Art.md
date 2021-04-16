@@ -14,3 +14,4 @@
 6. Add your white system logo to the new layer and center align it (Drag n Drop logo > Add Layer > Deselect > Effects > Object Align > Center Both)
 7. Set opacity to the logo layer to around 190 to 215 (Layer Window > Properties > Opacity)
 8. Don't merge layers before saving as jpg (File > Save as > Name it > jpg)
+9. Place jpg in `_art/art/` folder
